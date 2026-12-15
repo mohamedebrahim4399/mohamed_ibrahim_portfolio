@@ -1,20 +1,18 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Mohamed Ibrahim ElSekely
 
-# Run and deploy your AI Studio app
+React and TypeScript portfolio built with Vite. The public site is hosted at https://mohamed-ibrahim-portfolio-xi.vercel.app/. Local edits are independent of that deployment.
 
-This contains everything you need to run your app locally.
+## Development
 
-View your app in AI Studio: https://ai.studio/apps/adc39c33-357e-4521-a159-c5bbfe32c432
+Use Node.js 22 or 24. Run `npm ci` and then `npm run dev`. No API keys are required.
 
-## Run Locally
+Run `npm run build` to check TypeScript and build the static site in `dist/`. Run `npm run preview` to inspect that build. For a portable HTML copy with local fonts, photos and the PDF embedded, run `npm run standalone`. The outputs of that command include `dist/Mohamed_Ibrahim_Portfolio.html`. Use the regular build command for Vercel.
 
-**Prerequisites:**  Node.js
+## Editing
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- Edit the projects, career timeline, contact links and CV path in `src/projects.ts`.
+- The hero, skills and WhatsApp links are in `src/App.tsx`. The first four projects have large cards. The two hero devices link to Andalusia and Otluo.
+- Replace the PDF in `public/` when updating the CV. Keep its filename or update the matching path.
+- App icons and screenshots in `public/images/` come from the corresponding public Google Play listings. Each icon has suffix 0. The supplied portrait uses an SVG clipping path in `src/Portrait.tsx` to hide the background in both layouts. Update the path when replacing this photo. The original publishers retain rights to their respective app assets.
+- The Andalusia case study covers the two previous apps. The retired listing identifiers were `com.andalusia.health` and `6462872140`. The active store links point to the unified app.
+- Tmeny uses the Egyptian Google Play listing. The previous Otluo App Store listing ID is `1112583129`.
